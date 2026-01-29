@@ -1,2 +1,2 @@
-# TomyBaby
-askout about a special thing...
+#TomyBaby
+askout-about-a-special-thing
